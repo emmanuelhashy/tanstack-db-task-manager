@@ -2,11 +2,8 @@
     script: typeof document === "object" ? document.currentScript : undefined,
     chunks: [
   "static/chunks/[root-of-the-server]__f6202ce6._.css",
-  "static/chunks/node_modules_@tanstack_db_dist_esm_be691bdc._.js",
-  "static/chunks/node_modules_@tanstack_query-core_build_modern_31e467a3._.js",
-  "static/chunks/node_modules_zod_v4_74759941._.js",
-  "static/chunks/node_modules_4fc352e9._.js",
-  "static/chunks/src_b1ac22af._.js"
+  "static/chunks/node_modules_8cef6b21._.js",
+  "static/chunks/src_app_providers_tsx_9c18dcf0._.js"
 ],
     source: "dynamic"
 });

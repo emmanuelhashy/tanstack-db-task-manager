@@ -6,8 +6,8 @@ import { Providers } from './providers'
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "TanStack DB CRUD Demo",
-  description: "A comprehensive CRUD application demonstrating TanStack DB features",
+  title: "TanStack DB Transactions Demo",
+  description: "An order management application demonstrating TanStack DB Transactions features",
 };
 
 export default function RootLayout({

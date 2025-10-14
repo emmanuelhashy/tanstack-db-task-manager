@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///Users/emmanueljohn/Desktop/test/tanstack-db-task-manager/src/app/providers.tsx"],"sourcesContent":["'use client'\n\nimport { QueryClientProvider } from '@tanstack/react-query'\nimport { QueryClient } from '@tanstack/react-query'\n\nconst queryClient = new QueryClient()\n\nexport function Providers({ children }: { children: React.ReactNode }) {\n  return (\n    <QueryClientProvider client={queryClient}>\n      {children}\n    </QueryClientProvider>\n  )\n}\n"],"names":[],"mappings":";;;;;AAEA;AACA;AAHA;;;;AAKA,MAAM,cAAc,IAAI,+LAAW;AAE5B,SAAS,UAAU,KAA2C;QAA3C,EAAE,QAAQ,EAAiC,GAA3C;IACxB,qBACE,6LAAC,gNAAmB;QAAC,QAAQ;kBAC1B;;;;;;AAGP;KANgB","debugId":null}}]
+}

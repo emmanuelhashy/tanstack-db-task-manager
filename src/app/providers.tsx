@@ -1,7 +1,9 @@
 'use client'
 
 import { QueryClientProvider } from '@tanstack/react-query'
-import { queryClient } from '@/lib/collections'
+import { QueryClient } from '@tanstack/react-query'
+
+const queryClient = new QueryClient()
 
 export function Providers({ children }: { children: React.ReactNode }) {
   return (
